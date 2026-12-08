@@ -14,15 +14,15 @@ x install scipy
 
 ## Code insight
 
-Total: **791,876** lines of code across **1945** files in the top 5 languages.
+Total: **944,996** lines of code across **2449** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 496,923 | 40,035 | 72,252 | 1018 |
-| C | 108,964 | 46,528 | 16,584 | 282 |
-| ReStructuredText | 51,591 | 0 | 11,275 | 413 |
-| Cpp | 45,343 | 4,097 | 5,892 | 67 |
-| CHeader | 37,309 | 12,507 | 5,334 | 165 |
+| Python | 498,549 | 40,148 | 72,445 | 1020 |
+| Cpp | 150,206 | 20,267 | 18,503 | 269 |
+| C | 117,499 | 48,921 | 17,966 | 320 |
+| CHeader | 67,738 | 23,452 | 12,134 | 427 |
+| ReStructuredText | 51,650 | 0 | 11,284 | 413 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.18.1` (2026-08-21)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-08
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 15,282 · **Forks**: 6,177 · **Open issues**: 11,852 · **Contributors**: 1,834
+- **Stars**: 15,287 · **Forks**: 6,186 · **Open issues**: 11,859 · **Contributors**: 1,837
 
 ## Totals (cumulative)
 
-- **Releases**: 113 · **Merged PRs**: 12142 · **Open PRs**: 521 · **Closed issues**: 10407 · **Open issues**: 1445 · **Commits**: 38783
+- **Releases**: 113 · **Merged PRs**: 12173 · **Open PRs**: 516 · **Closed issues**: 10420 · **Open issues**: 1439 · **Commits**: 38861
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 125 | 112 | 40 | 58 | 201 |
-| last60d | 2026-10-07 | 0 | 238 | 157 | 79 | 92 | 373 |
-| 90d | 2026-09-07 | 0 | 361 | 187 | 101 | 122 | 515 |
-| last180d | 2026-06-09 | 3 | 771 | 262 | 208 | 174 | 1153 |
-| 360d | 2025-12-11 | 7 | 1432 | 332 | 408 | 264 | 2399 |
-| last720d | 2024-12-16 | 19 | 2610 | 368 | 972 | 403 | 4601 |
+| 30d | 2026-11-08 | 0 | 143 | 118 | 40 | 61 | 268 |
+| last60d | 2026-10-09 | 0 | 257 | 158 | 81 | 95 | 455 |
+| 90d | 2026-09-09 | 0 | 380 | 189 | 104 | 123 | 597 |
+| last180d | 2026-06-11 | 2 | 793 | 260 | 213 | 173 | 1235 |
+| 360d | 2025-12-13 | 7 | 1455 | 328 | 411 | 264 | 2481 |
+| last720d | 2024-12-18 | 19 | 2627 | 363 | 969 | 401 | 4655 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for scipy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:16:33Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:11:09Z._
