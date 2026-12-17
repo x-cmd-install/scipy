@@ -14,7 +14,7 @@ x install scipy
 
 ## Code insight
 
-Total: **951,567** lines of code across **2454** files in the top 5 languages.
+Total: **951,556** lines of code across **2454** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.18.1` (2026-08-21)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-17
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 15,312 · **Forks**: 6,223 · **Open issues**: 11,898 · **Contributors**: 1,858
+- **Stars**: 15,312 · **Forks**: 6,223 · **Open issues**: 11,902 · **Contributors**: 1,858
 
 ## Totals (cumulative)
 
-- **Releases**: 113 · **Merged PRs**: 12256 · **Open PRs**: 523 · **Closed issues**: 10452 · **Open issues**: 1446 · **Commits**: 38964
+- **Releases**: 113 · **Merged PRs**: 12257 · **Open PRs**: 533 · **Closed issues**: 10453 · **Open issues**: 1449 · **Commits**: 38965
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 179 | 124 | 50 | 76 | 350 |
-| last60d | 2026-10-17 | 0 | 299 | 177 | 85 | 111 | 540 |
-| 90d | 2026-09-17 | 0 | 415 | 209 | 112 | 136 | 683 |
-| last180d | 2026-06-19 | 2 | 829 | 267 | 220 | 191 | 1300 |
-| 360d | 2025-12-21 | 7 | 1501 | 337 | 416 | 275 | 2559 |
-| last720d | 2024-12-26 | 18 | 2666 | 370 | 978 | 410 | 4678 |
+| 30d | 2026-11-17 | 0 | 177 | 134 | 47 | 76 | 351 |
+| last60d | 2026-10-18 | 0 | 297 | 188 | 86 | 112 | 541 |
+| 90d | 2026-09-18 | 0 | 410 | 219 | 113 | 139 | 684 |
+| last180d | 2026-06-20 | 1 | 826 | 276 | 220 | 194 | 1301 |
+| 360d | 2025-12-22 | 7 | 1497 | 346 | 415 | 277 | 2560 |
+| last720d | 2024-12-27 | 18 | 2662 | 380 | 976 | 411 | 4675 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for scipy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:24:56Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T10:23:48Z._
