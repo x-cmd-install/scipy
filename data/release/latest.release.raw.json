@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6072,
       "digest": "sha256:1271363c098651e95681090ec3c60dce5088f58f17426f7363c18fdafbec3fe3",
-      "download_count": 1314,
+      "download_count": 1315,
       "created_at": "2026-08-21T23:49:39Z",
       "updated_at": "2026-08-21T23:49:40Z",
       "browser_download_url": "https://github.com/scipy/scipy/releases/download/v1.18.1/README.txt"
