@@ -14,11 +14,11 @@ x install scipy
 
 ## Code insight
 
-Total: **953,016** lines of code across **2455** files in the top 5 languages.
+Total: **953,050** lines of code across **2455** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 504,069 | 40,669 | 73,329 | 1022 |
+| Python | 504,102 | 40,677 | 73,333 | 1022 |
 | Cpp | 150,288 | 20,263 | 18,500 | 269 |
 | C | 117,495 | 48,986 | 17,975 | 320 |
 | CHeader | 68,201 | 23,551 | 12,208 | 429 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,376 · **Forks**: 6,332 · **Open issues**: 11,966 · **Contributors**: 1,873
+- **Stars**: 15,378 · **Forks**: 6,341 · **Open issues**: 11,967 · **Contributors**: 1,873
 
 ## Totals (cumulative)
 
-- **Releases**: 114 · **Merged PRs**: 12333 · **Open PRs**: 605 · **Closed issues**: 10487 · **Open issues**: 1479 · **Commits**: 39068
+- **Releases**: 114 · **Merged PRs**: 12337 · **Open PRs**: 612 · **Closed issues**: 10487 · **Open issues**: 1480 · **Commits**: 39072
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 193 | 173 | 56 | 85 | 320 |
-| last60d | 2026-10-31 | 1 | 318 | 249 | 100 | 125 | 575 |
-| 90d | 2026-10-01 | 1 | 428 | 283 | 133 | 158 | 726 |
-| last180d | 2026-07-03 | 2 | 845 | 348 | 228 | 223 | 1334 |
-| 360d | 2026-01-04 | 7 | 1543 | 420 | 441 | 306 | 2601 |
-| last720d | 2025-01-09 | 18 | 2684 | 454 | 983 | 439 | 4668 |
+| 30d | 2026-12-01 | 1 | 183 | 178 | 56 | 85 | 324 |
+| last60d | 2026-11-01 | 1 | 318 | 255 | 99 | 126 | 579 |
+| 90d | 2026-10-02 | 1 | 428 | 289 | 132 | 157 | 730 |
+| last180d | 2026-07-04 | 2 | 845 | 355 | 228 | 224 | 1338 |
+| 360d | 2026-01-05 | 7 | 1544 | 427 | 438 | 306 | 2605 |
+| last720d | 2025-01-10 | 18 | 2684 | 461 | 980 | 440 | 4664 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for scipy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:01:14Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:03:47Z._
