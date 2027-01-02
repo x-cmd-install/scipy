@@ -2,32 +2,32 @@ about:
   description: "SciPy library main repository"
   license: BSD-3-Clause
   homepage: https://scipy.org
-  head: c8c136b
+  head: d95afd8
   archived: false
   latestVersion: "v2.0.0rc1"
   latestRelease: "v1.18.1"
   latestPrerelease: "v2.0.0rc1"
-  collectedAt: 2027-01-01T07:26:26Z
+  collectedAt: 2027-01-02T06:56:15Z
 timeline:
   created: 2011-03-09
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-20
   lastRelease: 2026-08-21
   lastPrerelease: 2026-12-20
 popularity:
-  star: 15381
+  star: 15386
   watcher: 346
-  fork: 6349
+  fork: 6354
   release: 114
   contributor: 1874
-  pullRequest: 15520
-  issue: 11971
+  pullRequest: 15532
+  issue: 11973
 language:
-  Python: 23344773
+  Python: 23346335
   C++: 10330324
   C: 7875337
   Cython: 1233486
-  Meson: 154795
+  Meson: 154821
   Cuda: 70527
   C#: 45167
   Fortran: 34320
@@ -37,72 +37,72 @@ language:
   MATLAB: 4346
   R: 3059
   Batchfile: 1343
-totalBytes: 43142802
+totalBytes: 43144390
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
-    mergedPR: 174
-    openPR: 181
-    closedIssue: 55
-    openIssue: 87
-    commit: 326
+    mergedPR: 165
+    openPR: 184
+    closedIssue: 51
+    openIssue: 86
+    commit: 329
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
-    mergedPR: 319
-    openPR: 258
-    closedIssue: 98
-    openIssue: 129
-    commit: 581
+    mergedPR: 317
+    openPR: 264
+    closedIssue: 96
+    openIssue: 131
+    commit: 584
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 1
-    mergedPR: 429
-    openPR: 293
+    mergedPR: 431
+    openPR: 300
     closedIssue: 132
-    openIssue: 159
-    commit: 732
+    openIssue: 161
+    commit: 735
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 2
-    mergedPR: 844
-    openPR: 358
+    mergedPR: 845
+    openPR: 365
     closedIssue: 228
-    openIssue: 227
-    commit: 1340
+    openIssue: 229
+    commit: 1343
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 7
     mergedPR: 1541
-    openPR: 432
-    closedIssue: 437
-    openIssue: 308
-    commit: 2607
+    openPR: 439
+    closedIssue: 434
+    openIssue: 310
+    commit: 2610
   last720d:
-    since: 2025-01-11
-    release: 18
-    mergedPR: 2683
-    openPR: 466
-    closedIssue: 979
-    openIssue: 443
-    commit: 4659
+    since: 2025-01-12
+    release: 17
+    mergedPR: 2682
+    openPR: 473
+    closedIssue: 977
+    openIssue: 445
+    commit: 4652
 total:
   release: 114
-  mergedPR: 12340
-  openPR: 617
+  mergedPR: 12343
+  openPR: 624
   closedIssue: 10488
-  openIssue: 1483
-  commit: 39074
+  openIssue: 1485
+  commit: 39077
 ---
 path: /home/runner/.x-repo/github.com/scipy/scipy
-collectedAt: 2027-01-01T07:26:54Z
+collectedAt: 2027-01-02T06:56:47Z
 loc:
   Python:
-    code: 504119
-    comments: 40677
-    blanks: 73337
-    files: 1022
+    code: 504150
+    comments: 40679
+    blanks: 73350
+    files: 1023
   Cpp:
     code: 150288
     comments: 20263
@@ -134,7 +134,7 @@ loc:
     blanks: 2330
     files: 70
   Meson:
-    code: 4927
+    code: 4928
     comments: 305
     blanks: 497
     files: 114
@@ -244,10 +244,10 @@ loc:
     blanks: 255
     files: 192
 total:
-  code: 953150
-  comments: 249298
-  blanks: 144721
-  files: 3059
+  code: 953182
+  comments: 249300
+  blanks: 144734
+  files: 3060
 ---
 date: "2026-11-30"
 repo:
@@ -336,4 +336,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 30 are checked with a SAST tool'
 ---
-{"id":374742789,"author":{"login":"tylerjereddy","id":7903078,"node_id":"MDQ6VXNlcjc5MDMwNzg=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOABZIoc4WVh8F","tag_name":"v1.18.1","target_commitish":"main","name":"SciPy 1.18.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-08-21T17:56:03Z","updated_at":"2026-08-21T23:54:51Z","published_at":"2026-08-21T23:52:53Z","assets":[{"id":524404445,"node_id":"RA_kwDOABZIoc4fQcbd","name":"Changelog","label":null,"uploader":{"login":"tylerjereddy","id":7903078,"node_id":"MDQ6VXNlcjc5MDMwNzg=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":18600,"digest":"sha256:b25e6640c50d7fc9f3bcb84b34c9007c12f65506227f0a9c72c4e478af069cf1","download_count":812,"created_at":"2026-08-21T23:49:40Z","updated_at":"2026-08-21T23:49:40Z"},{"id":524404432,"node_id":"RA_kwDOABZIoc4fQcbQ","name":"README.txt","label":null,"uploader":{"login":"tylerjereddy","id":7903078,"node_id":"MDQ6VXNlcjc5MDMwNzg=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/plain","state":"uploaded","size":6072,"digest":"sha256:1271363c098651e95681090ec3c60dce5088f58f17426f7363c18fdafbec3fe3","download_count":1357,"created_at":"2026-08-21T23:49:39Z","updated_at":"2026-08-21T23:49:40Z"}],"body":"SciPy 1.18.1 Release Notes\r\n=====================\r\n\r\nSciPy `1.18.1` is a bug-fix release with no new features\r\ncompared to `1.18.0`. This release includes binaries on\r\nPyPI for Python `3.15`, and the minimum required version\r\nof the GCC toolchain has been increased to `10.3.0`.\r\n\r\n\r\nAuthors\r\n=======\r\n* Name (commits)\r\n* Wasim Akram (2) +\r\n* Jake Bowhay (1)\r\n* Michael Bratsch (1)\r\n* Dietrich Brunn (1)\r\n* Evgeni Burovski (1)\r\n* Aadya Chinubhai (1)\r\n* Lucas Colley (3)\r\n* Tekin Ertekin (1) +\r\n* Fuyugithub (2) +\r\n* Ralf Gommers (11)\r\n* Joren Hammudoglu (1)\r\n* Ijtihed Kilani (1) +\r\n* Andrew Nelson (2)\r\n* Ilhan Polat (1)\r\n* Tyler Reddy (39)\r\n* romao05 (1) +\r\n* Michael Simacek (1) +\r\n* Jacob Vanderplas (2)\r\n\r\n A total of 18 people contributed to this release.\r\n People with a \"+\" by their names contributed a patch for the first time.\r\n This list of names is automatically generated, and may not be fully complete.\r\n\r\nNote that the source and binary assets associated with this release were published to PyPI using [trusted publishing](https://docs.pypi.org/trusted-publishers/), and so the trusted assets and their hashes are made available more securely at https://pypi.org/project/scipy/1.18.1/ rather than providing them here in a less secure manner.\r\n\r\nA complete list of issues and pull requests associated with this release is available in the associated [`README.txt`](https://github.com/scipy/scipy/releases/download/v1.18.1/README.txt).","reactions":{"total_count":14,"+1":5,"-1":0,"laugh":0,"hooray":3,"confused":0,"heart":4,"rocket":2,"eyes":0}}
+{"id":374742789,"author":{"login":"tylerjereddy","id":7903078,"node_id":"MDQ6VXNlcjc5MDMwNzg=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOABZIoc4WVh8F","tag_name":"v1.18.1","target_commitish":"main","name":"SciPy 1.18.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-08-21T17:56:03Z","updated_at":"2026-08-21T23:54:51Z","published_at":"2026-08-21T23:52:53Z","assets":[{"id":524404445,"node_id":"RA_kwDOABZIoc4fQcbd","name":"Changelog","label":null,"uploader":{"login":"tylerjereddy","id":7903078,"node_id":"MDQ6VXNlcjc5MDMwNzg=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":18600,"digest":"sha256:b25e6640c50d7fc9f3bcb84b34c9007c12f65506227f0a9c72c4e478af069cf1","download_count":813,"created_at":"2026-08-21T23:49:40Z","updated_at":"2026-08-21T23:49:40Z"},{"id":524404432,"node_id":"RA_kwDOABZIoc4fQcbQ","name":"README.txt","label":null,"uploader":{"login":"tylerjereddy","id":7903078,"node_id":"MDQ6VXNlcjc5MDMwNzg=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/plain","state":"uploaded","size":6072,"digest":"sha256:1271363c098651e95681090ec3c60dce5088f58f17426f7363c18fdafbec3fe3","download_count":1360,"created_at":"2026-08-21T23:49:39Z","updated_at":"2026-08-21T23:49:40Z"}],"body":"SciPy 1.18.1 Release Notes\r\n=====================\r\n\r\nSciPy `1.18.1` is a bug-fix release with no new features\r\ncompared to `1.18.0`. This release includes binaries on\r\nPyPI for Python `3.15`, and the minimum required version\r\nof the GCC toolchain has been increased to `10.3.0`.\r\n\r\n\r\nAuthors\r\n=======\r\n* Name (commits)\r\n* Wasim Akram (2) +\r\n* Jake Bowhay (1)\r\n* Michael Bratsch (1)\r\n* Dietrich Brunn (1)\r\n* Evgeni Burovski (1)\r\n* Aadya Chinubhai (1)\r\n* Lucas Colley (3)\r\n* Tekin Ertekin (1) +\r\n* Fuyugithub (2) +\r\n* Ralf Gommers (11)\r\n* Joren Hammudoglu (1)\r\n* Ijtihed Kilani (1) +\r\n* Andrew Nelson (2)\r\n* Ilhan Polat (1)\r\n* Tyler Reddy (39)\r\n* romao05 (1) +\r\n* Michael Simacek (1) +\r\n* Jacob Vanderplas (2)\r\n\r\n A total of 18 people contributed to this release.\r\n People with a \"+\" by their names contributed a patch for the first time.\r\n This list of names is automatically generated, and may not be fully complete.\r\n\r\nNote that the source and binary assets associated with this release were published to PyPI using [trusted publishing](https://docs.pypi.org/trusted-publishers/), and so the trusted assets and their hashes are made available more securely at https://pypi.org/project/scipy/1.18.1/ rather than providing them here in a less secure manner.\r\n\r\nA complete list of issues and pull requests associated with this release is available in the associated [`README.txt`](https://github.com/scipy/scipy/releases/download/v1.18.1/README.txt).","reactions":{"total_count":14,"+1":5,"-1":0,"laugh":0,"hooray":3,"confused":0,"heart":4,"rocket":2,"eyes":0}}
